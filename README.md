@@ -18,13 +18,15 @@ I'm a Java developer from Chennai, India. I enjoy building things from end to en
 ![Kafka](https://img.shields.io/badge/Kafka-1B7F8C?style=flat-square)
 ![Maven](https://img.shields.io/badge/Maven-1B7F8C?style=flat-square)
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-3C4A57?style=flat-square)
-![Redis](https://img.shields.io/badge/Redis-3C4A57?style=flat-square)
+![ClickHouse](https://img.shields.io/badge/ClickHouse-3C4A57?style=flat-square)
+![MS SQL Server](https://img.shields.io/badge/MS_SQL_Server-3C4A57?style=flat-square)
+![Oracle](https://img.shields.io/badge/Oracle-3C4A57?style=flat-square)
 ![Docker](https://img.shields.io/badge/Docker-3C4A57?style=flat-square)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-3C4A57?style=flat-square)
+![Cloud](https://img.shields.io/badge/Cloud-3C4A57?style=flat-square)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-3C4A57?style=flat-square)
 ![JavaScript](https://img.shields.io/badge/JavaScript-3C4A57?style=flat-square)
 ![React](https://img.shields.io/badge/React-3C4A57?style=flat-square)
-![C++](https://img.shields.io/badge/C++-3C4A57?style=flat-square)
 
 ## Open source
 
