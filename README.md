@@ -33,6 +33,7 @@ I'm a Java developer from Chennai, India. I enjoy building things from end to en
 
 [User guide](https://github.com/RavichandranRaghu/EazyCompare/blob/main/Docs/USER-GUIDE.md) · [Roadmap](https://github.com/RavichandranRaghu/EazyCompare/blob/main/ROADMAP.md) · [How to contribute](https://github.com/RavichandranRaghu/EazyCompare/blob/main/CONTRIBUTING.md)
 
-## Say hello
+## Say hello!
 
 Have a question or an idea? [Open an issue](https://github.com/RavichandranRaghu/EazyCompare/issues) and let's talk.
+
