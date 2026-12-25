@@ -20,10 +20,10 @@ I'm a Java developer from Chennai, India. I enjoy building things from end to en
 
 ![ClickHouse](https://img.shields.io/badge/ClickHouse-3C4A57?style=flat-square)
 ![MS SQL Server](https://img.shields.io/badge/MS_SQL_Server-3C4A57?style=flat-square)
-![Oracle](https://img.shields.io/badge/Oracle-3C4A57?style=flat-square)
+![Oracle Database](https://img.shields.io/badge/Oracle_Database-3C4A57?style=flat-square)
 ![Docker](https://img.shields.io/badge/Docker-3C4A57?style=flat-square)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-3C4A57?style=flat-square)
-![Cloud](https://img.shields.io/badge/Cloud-3C4A57?style=flat-square)
+![Oracle Cloud Infrastructure (OCI)](https://img.shields.io/badge/Oracle_Cloud_Infrastructure_%28OCI%29-3C4A57?style=flat-square)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-3C4A57?style=flat-square)
 ![JavaScript](https://img.shields.io/badge/JavaScript-3C4A57?style=flat-square)
 ![React](https://img.shields.io/badge/React-3C4A57?style=flat-square)
