@@ -4,7 +4,7 @@
 
 I'm a Java developer from Chennai, India. I enjoy building things from end to end: Spring Boot services at the back, React at the front, and desktop tools when I want something of my own to use every day.
 
-- ☕ I mostly write **Java** with **Spring Boot** and **Spring Cloud**
+- ☕ I mostly write **Java** with **Spring Boot**
 - 🔭 I'm working on **[Eazy Compare](https://github.com/RavichandranRaghu/EazyCompare)**, a free compare and merge app for Windows
 - 🧩 I like microservices, clean APIs and tools that are simple to use
 - 🤝 Ideas, bug reports and pull requests are welcome
@@ -13,7 +13,6 @@ I'm a Java developer from Chennai, India. I enjoy building things from end to en
 
 ![Java](https://img.shields.io/badge/Java-1B7F8C?style=flat-square)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-1B7F8C?style=flat-square)
-![Spring Cloud](https://img.shields.io/badge/Spring_Cloud-1B7F8C?style=flat-square)
 ![Spring Security](https://img.shields.io/badge/Spring_Security-1B7F8C?style=flat-square)
 ![Kafka](https://img.shields.io/badge/Kafka-1B7F8C?style=flat-square)
 ![Maven](https://img.shields.io/badge/Maven-1B7F8C?style=flat-square)
